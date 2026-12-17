@@ -1,0 +1,7 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>研发投入强度因子</title>
+<link rel="stylesheet" href="theme.css"><style>.grid{grid-template-columns:repeat(4,1fr)}.item b{font:600 clamp(23px,3vw,36px) system-ui}.item small{margin:0 0 6px}h2{font-size:21px;margin:0}#chart,#detail{height:320px}@media(max-width:760px){.grid{grid-template-columns:repeat(2,1fr)}article,.item{padding:12px}#chart{height:280px}}</style>
+<main><header><strong>QUANTZONE   /   RDME</strong><a href="https://github.com/zhangqingyue127/rd-intensity-factor">GitHub ↗</a></header>
+<h1>研发投入强度因子</h1><p>按已公告研发费用与总市值的比值构建信号，使用 20 日均线版本。切换预测期，观察因子排名与未来收益的相关性。</p><header><span id="period"></span><select id="scope" aria-label="切换分析视图"></select></header>
+<section class="grid" id="stats"></section><article><h2 id="headline"></h2><div id="chart"></div></article>
+<article><h2 id="sub"></h2><div id="detail"></div><p>使用本地复现报告的日度 Rank IC 和 20 组等权收益。累计 Rank IC 为逐日求和，不代表收益。按下一交易日复权开盘至目标日收盘计算收益，未扣成本，多日窗口存在重叠。</p></article><footer>历史研究快照 · 仅供方法展示</footer></main>
+<script src="echarts.min.js"></script><script src="data.js"></script><script src="panel.js"></script></html>
